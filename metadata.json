@@ -1,0 +1,6 @@
+{
+  "name": "Audio Transcript Editor",
+  "description": "A high-fidelity landscape editor featuring voice gender detection, synchronized transcript lists, and interactive multi-track timelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
